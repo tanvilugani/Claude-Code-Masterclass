@@ -12,6 +12,12 @@ export default function Home() {
           P<Clock8 className="logo" strokeWidth={2.75} />cket Heist
         </h1>
         <div>Tiny missions. Big office mischief.</div>
+        <p>
+          Welcome to Pocket Heist — your headquarters for tiny acts of office mischief.
+          Plan capers, recruit accomplices, and watch the clock tick down on every job.
+          Whether you&apos;re swiping the last donut or staging an elaborate stapler
+          relocation, every heist starts here.
+        </p>
       </div>
     </div>
   )
